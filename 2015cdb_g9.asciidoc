@@ -15,3 +15,5 @@
 6.40023154 顏邦智
 
 http://wordpress-2015course.rhcloud.com/?cat=31[Wordpress 網誌]
+
+https://waffle.io/40223229/2015cdb_g9[wafflo連結]
